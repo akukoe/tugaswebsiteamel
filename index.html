@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hobi</title>
+
+<style>
+    body { font-family: Arial; margin: 0; background: #f2f2f2; }
+    header { background: #bd2557; padding: 25px; color: white; text-align: center; }
+
+    .container { width: 90%; max-width: 1200px; margin: auto; padding: 40px 0; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; }
+    .card {
+        background: #bcc4ba;
+        border-radius: 12px;
+        padding: 15px;
+        text-align: center;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .card img {
+        background: #bcc4ba;
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+    .btn {
+        display: inline-block;
+        margin-top: 15px;
+        padding: 10px 15px;
+        background: #bd2557;
+        color: white;
+        border-radius: 6px;
+        text-decoration: none;
+    }
+
+    .card-pengertian {
+        width: 100%;
+        max-width: 700px;
+        background: #bcc4ba;
+        margin: 0 auto 40px auto;
+        text-align: center;
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    }
+
+    .comment-box {
+        background: #ffffff;
+        border: 2px solid #f7c7dd;
+        padding: 25px;
+        border-radius: 12px;
+        max-width: 700px;
+        margin: 50px auto;
+    }
+    textarea, input[type="text"], input[type="email"] {
+        width: 100%;
+        padding: 12px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        margin-bottom: 18px;
+        font-size: 15px;
+    }
+    input[type="submit"] {
+        background: #bd2557;
+        color: white;
+        padding: 12px 20px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 15px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Hobi</h1>
+</header>
+
+<!-- CONTAINER CARD PENGERTIAN -->
+<div class="container">
+    <div class="card-pengertian">
+        <h2>Hobi</h2>
+        <p>Hobi adalah kegiatan atau kesenangan yang dilakukan seseorang secara sukarela dan rutin di waktu luang untuk mengisi waktu, bersenang-senang, melepas stres, atau mengembangkan minat dan bakat pribadi. Hobi bisa bermacam-macam, misalnya membaca, menulis, bermain musik, olahraga, berkebun, atau mengoleksi sesuatu. Memiliki hobi tidak hanya membuat seseorang lebih bahagia, tetapi juga bisa meningkatkan kreativitas, keterampilan, dan kesejahteraan mental.</p>
+    </div>
+</div>
+
+<!-- CONTAINER CARD HOBI LAIN -->
+<div class="container">
+    <div class="grid">
+
+        <div class="card">
+            <img src="arts.jpeg" alt="Arts & Creativity" />
+            <h3>Arts & Creativity</h3>
+            <p>Arts & Creativity merupakam proses kita dalam berekspresi dan berinovasi lewat berbagai bentuk seni dan pemikiran kreatif. Hal ini membantu kita lebih bebas mengungkapan diri, meningkatkan imajinasi, dan menyiptakan sesuatu yang mempunyai nilai atau makna.</p>
+            <a class="btn" href="arts.html">Lihat</a>
+        </div>
+
+        <div class="card">
+            <img src="sports.jpg" alt="Sports & Active Lifestyle" />
+            <h3>Sports & Active Lifestyle</h3>
+            <p>Sport and Active Lifestyle adalah gaya hidup yang menjadikan aktivitas fisik sebagai bagian dari rutinitas sehari-hari, seperti berolahraga, berjalan kaki, atau bersepeda. Gaya hidup ini bertujuan untuk menjaga kesehatan tubuh dan mental, meningkatkan kebugaran, mengurangi stres, serta membantu menciptakan pola hidup yang lebih sehat, seimbang, dan produktif.</p>
+            <a class="btn" href="sports.html">Lihat</a>
+        </div>
+
+        <div class="card">
+            <img src="entertaiment.jpg" alt="Entertainment & Relaxation" />
+            <h3>Entertainment & Relaxation</h3>
+            <p>Entertainment and relaxation adalah aktivitas yang bertujuan untuk memberikan hiburan dan waktu istirahat bagi tubuh dan pikiran, seperti menonton film, mendengarkan musik, membaca, atau sekadar bersantai. Kegiatan ini membantu mengurangi stres, memperbaiki suasana hati, serta menjaga keseimbangan antara kesibukan dan waktu istirahat dalam kehidupan sehari-hari.</p>
+            <a class="btn" href="entertainment.html">Lihat</a>
+        </div>
+
+        <div class="card">
+            <img src="explore.jpg" alt="Exploration & Social Experience" />
+            <h3>Exploration & Social Experience</h3>
+            <p>Exploration and social experiment adalah aktivitas yang bertujuan untuk mengeksplorasi lingkungan, pengalaman baru, serta memahami perilaku manusia dalam situasi tertentu. Kegiatan ini dapat berupa menjelajahi tempat baru, mencoba aktivitas yang belum pernah dilakukan, atau melakukan percobaan sosial untuk melihat bagaimana orang merespons kondisi tertentu. Aktivitas ini membantu memperluas wawasan, meningkatkan rasa ingin tahu, serta memberikan pemahaman yang lebih dalam tentang diri sendiri dan interaksi sosial dalam kehidupan sehari-hari.</p>
+            <a class="btn" href="exploration.html">Lihat</a>
+        </div>
+
+    </div>
+</div>
+
+<!-- FORM KOMENTAR -->
+<div class="comment-box">
+    <h2>Leave a Comment</h2>
+
+    <form id="commentForm" onsubmit="addComment(event)">
+        <textarea name="komentar" id="komentarInput" placeholder="Ketik komentar..." rows="5" required></textarea>
+        <input type="text" name="nama" id="namaInput" placeholder="Name *" required />
+        
+        <input type="submit" value="SUBMIT »" />
+    </form>
+</div>
+
+<!-- DAFTAR KOMENTAR -->
+<div class="comment-box">
+    <h2>Komentar Pengunjung</h2>
+    <div id="commentList"></div>
+</div>
+
+<script>
+// Ambil komentar dari localStorage, kalau tidak ada jadikan array kosong
+let comments = JSON.parse(localStorage.getItem("comments")) || [];
+
+// Tampilkan komentar saat halaman dibuka
+displayComments();
+
+// Fungsi untuk menambah komentar baru
+function addComment(event) {
+    event.preventDefault();
+
+    const nama = document.getElementById("namaInput").value.trim();
+    const komentar = document.getElementById("komentarInput").value.trim();
+
+    if(nama === "" || komentar === "") {
+        alert("Nama dan komentar harus diisi!");
+        return;
+    }
+
+    const newComment = {
+        nama: nama,
+        komentar: komentar
+    };
+
+    // Tambahkan komentar baru ke array
+    comments.push(newComment);
+
+    // Simpan kembali ke localStorage
+    localStorage.setItem("comments", JSON.stringify(comments));
+
+    // Tampilkan ulang komentar
+    displayComments();
+
+    // Reset form
+    document.getElementById("commentForm").reset();
+}
+
+// Fungsi untuk menampilkan komentar
+function displayComments() {
+    const list = document.getElementById("commentList");
+    list.innerHTML = "";
+
+    comments.forEach(item => {
+        const div = document.createElement("div");
+        div.style.padding = "12px";
+        div.style.borderBottom = "1px solid #ddd";
+        div.innerHTML = `
+            <strong>${escapeHTML(item.nama)}</strong><br>
+            <p>${escapeHTML(item.komentar)}</p>
+        `;
+        list.appendChild(div);
+    });
+}
+
+// Fungsi untuk mencegah XSS sederhana (escape karakter HTML)
+function escapeHTML(text) {
+    const div = document.createElement('div');
+    div.textContent = text;
+    return div.innerHTML;
+}
+</script>
+
+</body>
+</html>
